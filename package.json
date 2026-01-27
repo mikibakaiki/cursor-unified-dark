@@ -3,7 +3,7 @@
   "displayName": "Cursor Unified Dark",
   "description": "Cursor's dark theme ported to VS Code with a unified chat input background",
   "version": "1.0.0",
-  "publisher": "your-publisher-name",
+  "publisher": "mikibakaiki",
   "engines": {
     "vscode": "^1.60.0"
   },
@@ -19,7 +19,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-username/cursor-unified-dark"
+    "url": "https://github.com/mikibakaiki/cursor-unified-dark"
   },
   "contributes": {
     "themes": [
