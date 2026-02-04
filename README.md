@@ -22,7 +22,25 @@ This theme fixes the chat input background inconsistency when porting Cursor's t
 
 ## Screenshots
 
-_Add screenshots here_
+### TypeScript
+
+![TypeScript syntax highlighting](images/typescript_file.png)
+*Clean syntax highlighting for TypeScript with excellent contrast*
+
+### React/TSX
+
+![React component with JSX](images/react_tsx_file.png)
+*Modern React components with beautiful JSX syntax highlighting*
+
+### Python
+
+![Python code example](images/python_file.png)
+*Python syntax with clear distinction between keywords, strings, and functions*
+
+### CSS
+
+![CSS styling](images/css_file.png)
+*CSS with vibrant color highlighting for selectors, properties, and values*
 
 ## Contributing
 
